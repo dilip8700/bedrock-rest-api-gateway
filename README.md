@@ -71,7 +71,7 @@ Replace `<SECRET_ARN>` with the ARN obtained in Step 1:
 ```bash
 aws cloudformation create-stack \
     --stack-name BedrockProxyAPI \
-    --template-url https://raw.githubusercontent.com/dilip8700/bedrock-rest-api-gateway/refs/heads/main/BedrockProxy.template \
+    --template-url https://aws-gcr-solutions.s3.amazonaws.com/bedrock-access-gateway/latest/BedrockProxy.template \
     --parameters ParameterKey=ApiKeySecretArn,ParameterValue=<SECRET_ARN> \
     --capabilities CAPABILITY_IAM \
     --region us-east-1
